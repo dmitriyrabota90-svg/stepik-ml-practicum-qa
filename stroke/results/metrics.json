@@ -1,0 +1,116 @@
+{
+  "eda": {
+    "shape": [
+      5110,
+      12
+    ],
+    "types": {
+      "id": "int64",
+      "gender": "object",
+      "age": "float64",
+      "hypertension": "int64",
+      "heart_disease": "int64",
+      "ever_married": "object",
+      "work_type": "object",
+      "Residence_type": "object",
+      "avg_glucose_level": "float64",
+      "bmi": "float64",
+      "smoking_status": "object",
+      "stroke": "int64"
+    },
+    "missing": {
+      "id": 0,
+      "gender": 0,
+      "age": 0,
+      "hypertension": 0,
+      "heart_disease": 0,
+      "ever_married": 0,
+      "work_type": 0,
+      "Residence_type": 0,
+      "avg_glucose_level": 0,
+      "bmi": 201,
+      "smoking_status": 0,
+      "stroke": 0
+    },
+    "duplicate_rows": 0,
+    "target": {
+      "0": 4861,
+      "1": 249
+    }
+  },
+  "train_n": 3832,
+  "validation_n": 1278,
+  "validation_target": {
+    "count": 1278.0,
+    "mean": 0.048513302034428794,
+    "std": 0.21493233491839545,
+    "min": 0.0,
+    "25%": 0.0,
+    "50%": 0.0,
+    "75%": 0.0,
+    "max": 1.0
+  },
+  "protocol": "Seeded stratified split; no overlap by technical ID",
+  "metrics": {
+    "dummy": {
+      "ap": 0.048513302034428794,
+      "roc_auc": 0.5,
+      "accuracy": 0.9514866979655712,
+      "confusion_threshold_0.5": [
+        [
+          1216,
+          0
+        ],
+        [
+          62,
+          0
+        ]
+      ]
+    },
+    "logistic": {
+      "ap": 0.2632983537024923,
+      "roc_auc": 0.8461507852292021,
+      "accuracy": 0.9514866979655712,
+      "confusion_threshold_0.5": [
+        [
+          1215,
+          1
+        ],
+        [
+          61,
+          1
+        ]
+      ]
+    },
+    "random_forest": {
+      "ap": 0.2005906213683222,
+      "roc_auc": 0.8156700976230898,
+      "accuracy": 0.9514866979655712,
+      "confusion_threshold_0.5": [
+        [
+          1216,
+          0
+        ],
+        [
+          62,
+          0
+        ]
+      ]
+    }
+  },
+  "selected": "logistic",
+  "selection_metric": "ap",
+  "features": [
+    "gender",
+    "age",
+    "hypertension",
+    "heart_disease",
+    "ever_married",
+    "work_type",
+    "Residence_type",
+    "avg_glucose_level",
+    "bmi",
+    "smoking_status"
+  ],
+  "limits": "Validation is used to choose candidates: no independent generalization or leaderboard result is claimed."
+}

@@ -1,0 +1,116 @@
+{
+  "eda": {
+    "shape": [
+      10000,
+      12
+    ],
+    "types": {
+      "customer_id": "int64",
+      "credit_score": "int64",
+      "country": "object",
+      "gender": "object",
+      "age": "int64",
+      "tenure": "int64",
+      "balance": "float64",
+      "products_number": "int64",
+      "credit_card": "int64",
+      "active_member": "int64",
+      "estimated_salary": "float64",
+      "churn": "int64"
+    },
+    "missing": {
+      "customer_id": 0,
+      "credit_score": 0,
+      "country": 0,
+      "gender": 0,
+      "age": 0,
+      "tenure": 0,
+      "balance": 0,
+      "products_number": 0,
+      "credit_card": 0,
+      "active_member": 0,
+      "estimated_salary": 0,
+      "churn": 0
+    },
+    "duplicate_rows": 0,
+    "target": {
+      "0": 7963,
+      "1": 2037
+    }
+  },
+  "train_n": 7500,
+  "validation_n": 2500,
+  "validation_target": {
+    "count": 2500.0,
+    "mean": 0.2036,
+    "std": 0.4027554155686897,
+    "min": 0.0,
+    "25%": 0.0,
+    "50%": 0.0,
+    "75%": 0.0,
+    "max": 1.0
+  },
+  "protocol": "Seeded stratified split; no overlap by technical ID",
+  "metrics": {
+    "dummy": {
+      "ap": 0.2036,
+      "roc_auc": 0.5,
+      "accuracy": 0.7964,
+      "confusion_threshold_0.5": [
+        [
+          1991,
+          0
+        ],
+        [
+          509,
+          0
+        ]
+      ]
+    },
+    "logistic": {
+      "ap": 0.49159552987375904,
+      "roc_auc": 0.7836413171649632,
+      "accuracy": 0.8092,
+      "confusion_threshold_0.5": [
+        [
+          1926,
+          65
+        ],
+        [
+          412,
+          97
+        ]
+      ]
+    },
+    "random_forest": {
+      "ap": 0.7092054482923079,
+      "roc_auc": 0.8676638192100207,
+      "accuracy": 0.8704,
+      "confusion_threshold_0.5": [
+        [
+          1936,
+          55
+        ],
+        [
+          269,
+          240
+        ]
+      ]
+    }
+  },
+  "selected": "random_forest",
+  "selection_metric": "ap",
+  "features": [
+    "credit_score",
+    "country",
+    "gender",
+    "age",
+    "tenure",
+    "balance",
+    "products_number",
+    "credit_card",
+    "active_member",
+    "estimated_salary"
+  ],
+  "limits": "Validation is used to choose candidates: no independent generalization or leaderboard result is claimed."
+}

@@ -1,0 +1,90 @@
+{
+  "eda": {
+    "shape": [
+      4746,
+      12
+    ],
+    "types": {
+      "Posted On": "object",
+      "BHK": "int64",
+      "Rent": "int64",
+      "Size": "int64",
+      "Floor": "object",
+      "Area Type": "object",
+      "Area Locality": "object",
+      "City": "object",
+      "Furnishing Status": "object",
+      "Tenant Preferred": "object",
+      "Bathroom": "int64",
+      "Point of Contact": "object"
+    },
+    "missing": {
+      "Posted On": 0,
+      "BHK": 0,
+      "Rent": 0,
+      "Size": 0,
+      "Floor": 0,
+      "Area Type": 0,
+      "Area Locality": 0,
+      "City": 0,
+      "Furnishing Status": 0,
+      "Tenant Preferred": 0,
+      "Bathroom": 0,
+      "Point of Contact": 0
+    },
+    "duplicate_rows": 0,
+    "target": {
+      "count": 4746.0,
+      "mean": 34993.45132743363,
+      "std": 78106.4129373483,
+      "min": 1200.0,
+      "25%": 10000.0,
+      "50%": 16000.0,
+      "75%": 33000.0,
+      "max": 3500000.0
+    }
+  },
+  "train_n": 3768,
+  "validation_n": 978,
+  "validation_target": {
+    "count": 978.0,
+    "mean": 46938.25153374233,
+    "std": 64714.057659724946,
+    "min": 3000.0,
+    "25%": 14000.0,
+    "50%": 25000.0,
+    "75%": 50000.0,
+    "max": 680000.0
+  },
+  "protocol": "Time split at 2022-07-01, dates excluded from features",
+  "metrics": {
+    "dummy": {
+      "mae": 34665.79141104295,
+      "rmse": 72136.53064857132
+    },
+    "ridge": {
+      "mae": 23759.74074967892,
+      "rmse": 43425.289049774896
+    },
+    "random_forest": {
+      "mae": 16348.581139265085,
+      "rmse": 41147.01770976003
+    }
+  },
+  "selected": "random_forest",
+  "selection_metric": "mae",
+  "features": [
+    "BHK",
+    "Size",
+    "Area Type",
+    "Area Locality",
+    "City",
+    "Furnishing Status",
+    "Tenant Preferred",
+    "Bathroom",
+    "floor_number",
+    "building_floors",
+    "floor_fraction"
+  ],
+  "limits": "Validation is used to choose candidates: no independent generalization or leaderboard result is claimed."
+}

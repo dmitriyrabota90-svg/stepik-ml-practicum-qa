@@ -1,0 +1,143 @@
+{
+  "eda": {
+    "shape": [
+      5282,
+      21
+    ],
+    "types": {
+      "customerID": "object",
+      "gender": "object",
+      "SeniorCitizen": "int64",
+      "Partner": "object",
+      "Dependents": "object",
+      "tenure": "int64",
+      "PhoneService": "object",
+      "MultipleLines": "object",
+      "InternetService": "object",
+      "OnlineSecurity": "object",
+      "OnlineBackup": "object",
+      "DeviceProtection": "object",
+      "TechSupport": "object",
+      "StreamingTV": "object",
+      "StreamingMovies": "object",
+      "Contract": "object",
+      "PaperlessBilling": "object",
+      "PaymentMethod": "object",
+      "MonthlyCharges": "float64",
+      "TotalCharges": "object",
+      "Churn": "object"
+    },
+    "missing": {
+      "customerID": 0,
+      "gender": 0,
+      "SeniorCitizen": 0,
+      "Partner": 0,
+      "Dependents": 0,
+      "tenure": 0,
+      "PhoneService": 0,
+      "MultipleLines": 0,
+      "InternetService": 0,
+      "OnlineSecurity": 0,
+      "OnlineBackup": 0,
+      "DeviceProtection": 0,
+      "TechSupport": 0,
+      "StreamingTV": 0,
+      "StreamingMovies": 0,
+      "Contract": 0,
+      "PaperlessBilling": 0,
+      "PaymentMethod": 0,
+      "MonthlyCharges": 0,
+      "TotalCharges": 0,
+      "Churn": 0
+    },
+    "duplicate_rows": 0,
+    "target": {
+      "No": 3880,
+      "Yes": 1402
+    }
+  },
+  "train_n": 3961,
+  "validation_n": 1321,
+  "validation_target": {
+    "count": 1321.0,
+    "mean": 0.2657077971233914,
+    "std": 0.4418766480914699,
+    "min": 0.0,
+    "25%": 0.0,
+    "50%": 0.0,
+    "75%": 1.0,
+    "max": 1.0
+  },
+  "protocol": "Seeded stratified split; no overlap by technical ID",
+  "metrics": {
+    "dummy": {
+      "ap": 0.2657077971233914,
+      "roc_auc": 0.5,
+      "accuracy": 0.7342922028766087,
+      "confusion_threshold_0.5": [
+        [
+          970,
+          0
+        ],
+        [
+          351,
+          0
+        ]
+      ]
+    },
+    "logistic": {
+      "ap": 0.6596441476320273,
+      "roc_auc": 0.8428025964108439,
+      "accuracy": 0.7993943981831946,
+      "confusion_threshold_0.5": [
+        [
+          857,
+          113
+        ],
+        [
+          152,
+          199
+        ]
+      ]
+    },
+    "random_forest": {
+      "ap": 0.6600274100398705,
+      "roc_auc": 0.8434898816342116,
+      "accuracy": 0.8039364118092355,
+      "confusion_threshold_0.5": [
+        [
+          882,
+          88
+        ],
+        [
+          171,
+          180
+        ]
+      ]
+    }
+  },
+  "selected": "random_forest",
+  "selection_metric": "ap",
+  "features": [
+    "gender",
+    "SeniorCitizen",
+    "Partner",
+    "Dependents",
+    "tenure",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod",
+    "MonthlyCharges",
+    "TotalCharges"
+  ],
+  "limits": "Validation is used to choose candidates: no independent generalization or leaderboard result is claimed."
+}
